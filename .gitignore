@@ -1,0 +1,17 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+
+# Зависимости и сгенерированные артефакты
+node_modules/
+_site/
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+*.log
+balance-output.txt
